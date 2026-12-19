@@ -1454,6 +1454,10 @@ img {
   position: absolute;
   bottom: 12px;
   right: 12px;
+  max-width: 190px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   background: var(--bg-app);
   color: var(--cream);
   padding: 5px 10px;

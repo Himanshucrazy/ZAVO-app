@@ -9,6 +9,14 @@ The UI adapts to a phone-sized frame on desktop and fills the screen on mobile b
 
 Restaurant data, ratings, offers, OTP verification, map preview, and payment labels are sample/simulated data. No real payments, SMS, email, or GPS services are connected.
 
+## Screenshots
+
+![ZAVO desktop view showing the LIVE API panel and Home screen](docs/screenshots/desktop-home.png)
+
+| Splash | Home | Restaurant Menu | Cart | Track Order |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Splash](docs/screenshots/mobile-splash.png) | ![Home](docs/screenshots/mobile-home.png) | ![Restaurant](docs/screenshots/mobile-restaurant.png) | ![Cart](docs/screenshots/mobile-cart.png) | ![Tracking](docs/screenshots/mobile-tracking.png) |
+
 ## What Works
 
 **Customer app**
